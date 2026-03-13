@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анастасия</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fce4ec, #f3e5f5, #e8eaf6, #e0f2f1);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+            color: #4a4a4a;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f48fb1, #ce93d8, #90caf9);
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+            box-shadow: 0 8px 32px rgba(206, 147, 216, 0.4);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 3em;
+            background: linear-gradient(135deg, #e91e63, #9c27b0, #3f51b5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #9575cd;
+            font-style: italic;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 35px;
+            margin: 30px 0;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h2 {
+            color: #7e57c2;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .card p {
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+
+        .qualities {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .quality {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: linear-gradient(135deg, rgba(244, 143, 177, 0.15), rgba(206, 147, 216, 0.15));
+            transition: transform 0.3s ease;
+        }
+
+        .quality:hover {
+            transform: scale(1.05);
+        }
+
+        .quality .icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .quality .label {
+            font-weight: bold;
+            color: #7e57c2;
+        }
+
+        .flowers {
+            text-align: center;
+            font-size: 2em;
+            padding: 20px;
+            letter-spacing: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #b39ddb;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="avatar">A</div>
+            <h1>Анастасия</h1>
+            <p class="subtitle">~ Воскресшая, дарящая свет ~</p>
+        </header>
+
+        <div class="card">
+            <h2>Обо мне</h2>
+            <p>
+                Привет! Меня зовут Анастасия. Моё имя в переводе с греческого означает
+                «воскресение» — и я стараюсь каждый день начинать с новой энергией и вдохновением.
+                Я люблю узнавать новое, творить и делать мир вокруг себя чуточку красивее.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Мои качества</h2>
+            <div class="qualities">
+                <div class="quality">
+                    <div class="icon">✨</div>
+                    <div class="label">Креативность</div>
+                </div>
+                <div class="quality">
+                    <div class="icon">💡</div>
+                    <div class="label">Любознательность</div>
+                </div>
+                <div class="quality">
+                    <div class="icon">🌸</div>
+                    <div class="label">Доброта</div>
+                </div>
+                <div class="quality">
+                    <div class="icon">🎯</div>
+                    <div class="label">Целеустремлённость</div>
+                </div>
+                <div class="quality">
+                    <div class="icon">🌍</div>
+                    <div class="label">Открытость</div>
+                </div>
+                <div class="quality">
+                    <div class="icon">💪</div>
+                    <div class="label">Сила духа</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Что я люблю</h2>
+            <p>
+                Мне нравится исследовать технологии, учиться новому и находить красоту
+                в простых вещах. Каждый день — это возможность стать лучше,
+                узнать что-то интересное и поделиться этим с миром.
+            </p>
+        </div>
+
+        <div class="flowers">
+            🌷 🌸 🌺 🌻 🌼
+        </div>
+
+        <footer>
+            <p>Создано с любовью &hearts; 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
